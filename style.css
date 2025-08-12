@@ -1,0 +1,95 @@
+p{
+    font-size: 18px;
+    color: rgb(241, 241, 246);
+}
+body{
+    background-image: url('./background.jpg');
+    background-size:cover;
+    background-repeat: no-repeat;
+    
+}
+.connection1{
+    text-align: center;
+    background-image: url('./bikes.jpg');
+    border-radius: 150px 0px 150px 0px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-left:39%;
+    margin-top: 5%;
+    width : 500px;
+    height : 450px;
+}
+.text1{
+    margin-left: 20%;
+    font-size:200%;
+    margin-right: 10%;
+}
+#im1{
+    width :50px;
+    height:50px;
+    background-size: cover;
+    opacity: 0.9;
+} 
+.connection2{
+    background-image: url('./food.jpg');
+    border-radius: 150px 0px 150px 0px;
+    background-size: cover;
+    background-position: right;
+    background-repeat: no-repeat;
+    margin-left:39%;
+    margin-top: 5%;
+    width : 500px;
+    height : 450px;
+}
+.text2{
+    margin-left: 20%;
+    font-size:200%;
+    margin-right: 10%;
+}
+.connection3{
+    background-image: url('./games.jpg');
+    border-radius: 150px 0px 150px 0px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-left:39%;    
+    margin-top: 5%;
+    width : 500px;
+    height : 450px;
+}
+.text3{
+    margin-left: 20%;
+    font-size:200%;
+    margin-right: 10%;
+}
+.connection4{
+    background-image: url('./place.jpg');
+    border-radius: 150px 0px 150px 0px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-left:39%;    
+    margin-top: 5%;
+    width : 500px;
+    height : 450px;
+}
+.text4{
+    margin-left: 20%;
+    font-size:200%;
+    margin-right: 10%;
+}
+.connection5{
+    background-image: url('./movie.jpg');
+    border-radius: 150px 0px 150px 0px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-left:39%;    
+    margin-top: 5%;
+    width : 500px;
+    height : 450px;
+}
+.text5{
+    margin-left: 20%;
+    font-size:200%;
+    margin-right: 10%;
+}
+
+
